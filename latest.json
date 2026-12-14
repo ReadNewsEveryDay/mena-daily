@@ -1,25 +1,25 @@
 {
-    "date":  "2026-12-13",
-    "data":  "data/2026-12-13-report-9a5c22.json",
+    "date":  "2026-12-14",
+    "data":  "data/2026-12-14-report-ef3073.json",
     "pageUrl":  "https://readnewseveryday.github.io/mena-daily/today.html",
-    "title":  "今日日报 2026-12-13",
-    "updated":  "2026-12-14T20:43:14.8596145+08:00",
+    "title":  "今日日报 2026-12-14",
+    "updated":  "2026-12-15T00:41:54.1836883+08:00",
     "sections":  [
                      {
                          "id":  "cards",
                          "title":  "热点事件卡",
-                         "count":  41
+                         "count":  83
                      },
                      {
                          "id":  "intl",
                          "title":  "国际新闻日报",
-                         "count":  70
+                         "count":  114
                      },
                      {
                          "id":  "mena",
                          "title":  "中东官媒日报",
-                         "count":  93
+                         "count":  184
                      }
                  ],
-    "items":  204
+    "items":  381
 }
