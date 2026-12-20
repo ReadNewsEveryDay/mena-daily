@@ -1,20 +1,20 @@
 {
-    "date":  "2026-12-19",
-    "data":  "data/2026-12-19-report-cloud-936bc5.json",
+    "date":  "2026-12-20",
+    "data":  "data/2026-12-20-report-cloud-656e08.json",
     "pageUrl":  "https://readnewseveryday.github.io/mena-daily/cloud.html",
-    "title":  "今日日报（云端） 2026-12-19",
-    "updated":  "2026-12-19T21:38:07.3714644+00:00",
+    "title":  "今日日报（云端） 2026-12-20",
+    "updated":  "2026-12-20T21:56:56.7513324+00:00",
     "sections":  [
                      {
                          "id":  "intl",
                          "title":  "国际新闻日报",
-                         "count":  118
+                         "count":  91
                      },
                      {
                          "id":  "mena",
                          "title":  "中东官媒日报",
-                         "count":  322
+                         "count":  336
                      }
                  ],
-    "items":  440
+    "items":  427
 }
